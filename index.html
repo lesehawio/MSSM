@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MSSM · Sanctum Ledger</title>
+    <title>MSSM · Royal Ledger</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
@@ -16,400 +16,377 @@
 
         body {
             font-family: 'Inter', -apple-system, sans-serif;
-            background: #0a0806;
+            background: #050403;
             min-height: 100vh;
-            padding: 28px;
+            padding: 32px 24px;
             display: flex;
             justify-content: center;
-            background-image: radial-gradient(ellipse at 50% 0%, rgba(212, 175, 55, 0.06) 0%, rgba(20, 13, 8, 0.3) 50%, #0a0806 100%);
-            background-attachment: fixed;
-            color: #EBE2D7;
+            background-image: radial-gradient(ellipse at 50% 0%, rgba(198, 161, 91, 0.04) 0%, transparent 60%);
+            color: #F1EBDD;
         }
 
         .container {
-            max-width: 1400px;
+            max-width: 1360px;
             width: 100%;
         }
 
-        /* header */
+        /* ===== HEADER ===== */
         .header {
             display: flex;
             justify-content: space-between;
             align-items: center;
-            margin-bottom: 40px;
-            padding: 16px 32px;
-            background: rgba(10, 8, 6, 0.7);
-            backdrop-filter: blur(16px);
-            border-radius: 100px;
-            border: 1px solid rgba(212, 175, 55, 0.06);
-            box-shadow: 0 8px 40px rgba(0,0,0,0.7), inset 0 1px 0 rgba(212, 175, 55, 0.04);
+            margin-bottom: 48px;
+            padding: 10px 0 16px 0;
+            border-bottom: 1px solid rgba(198, 161, 91, 0.10);
             flex-wrap: wrap;
             gap: 12px;
         }
 
         .logo {
-            font-size: 24px;
-            font-weight: 600;
+            font-size: 22px;
+            font-weight: 500;
             letter-spacing: 8px;
-            color: #D4AF37;
+            color: #C6A15B;
             display: flex;
             align-items: center;
             gap: 16px;
-            text-shadow: 0 0 40px rgba(212, 175, 55, 0.04);
         }
 
         .logo img {
-            height: 38px;
+            height: 40px;
             width: auto;
-            border-radius: 10px;
-            filter: drop-shadow(0 0 20px rgba(212, 175, 55, 0.08));
+            border-radius: 6px;
+            filter: drop-shadow(0 0 20px rgba(198, 161, 91, 0.05));
         }
 
         .logo span {
             font-weight: 300;
-            opacity: 0.2;
-            margin-right: 6px;
+            opacity: 0.15;
+            margin-right: 4px;
             font-size: 18px;
-            color: #C9B28A;
+            color: #A99F8D;
         }
 
         .date-badge {
             font-size: 13px;
-            color: #C9B28A;
-            background: rgba(212, 175, 55, 0.03);
-            padding: 8px 30px;
-            border-radius: 60px;
-            border: 1px solid rgba(212, 175, 55, 0.05);
-            backdrop-filter: blur(4px);
-            letter-spacing: 0.8px;
-            box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+            font-weight: 400;
+            color: #A99F8D;
+            letter-spacing: 0.5px;
+            padding: 6px 0;
+            border-bottom: 1px solid rgba(198, 161, 91, 0.08);
+            line-height: 1.6;
         }
 
-        /* main card — luxury feel */
+        /* ===== TOTAL WEALTH ===== */
         .total-box {
-            background: rgba(12, 9, 7, 0.7);
-            backdrop-filter: blur(16px);
-            border-radius: 56px;
-            padding: 40px 48px 32px;
-            margin-bottom: 30px;
-            border: 1px solid rgba(212, 175, 55, 0.04);
-            box-shadow: 0 24px 72px -20px rgba(0,0,0,0.95), inset 0 1px 0 rgba(212, 175, 55, 0.04);
-            transition: 0.3s ease;
+            padding: 24px 0 28px 0;
+            margin-bottom: 36px;
+            border-bottom: 1px solid rgba(198, 161, 91, 0.06);
             position: relative;
-            overflow: hidden;
         }
 
-        .total-box::before {
+        .total-box::after {
             content: '';
             position: absolute;
-            top: -50%;
-            left: -50%;
-            width: 200%;
-            height: 200%;
-            background: radial-gradient(circle at 30% 20%, rgba(212, 175, 55, 0.02), transparent 70%);
-            pointer-events: none;
-        }
-
-        .total-box:hover {
-            border-color: rgba(212, 175, 55, 0.08);
-            box-shadow: 0 28px 80px -20px rgba(0,0,0,1), inset 0 1px 0 rgba(212, 175, 55, 0.06);
+            bottom: -1px;
+            left: 0;
+            width: 120px;
+            height: 1px;
+            background: linear-gradient(90deg, rgba(198, 161, 91, 0.2), transparent);
         }
 
         .total-box .label {
-            font-size: 12px;
-            letter-spacing: 5px;
+            font-size: 11px;
+            letter-spacing: 4px;
             text-transform: uppercase;
-            color: #A68B6E;
+            color: #8D7447;
             font-weight: 400;
-            position: relative;
+            margin-bottom: 6px;
         }
 
         .total-box .amount {
-            font-size: 58px;
-            font-weight: 700;
-            color: #F5EFE6;
-            margin: 12px 0 14px;
-            letter-spacing: -1px;
-            text-shadow: 0 2px 40px rgba(212, 175, 55, 0.02);
-            position: relative;
+            font-size: 62px;
+            font-weight: 500;
+            color: #F1EBDD;
+            letter-spacing: -0.5px;
+            line-height: 1.1;
+            margin: 4px 0 16px 0;
         }
 
         .total-box .parts {
             display: flex;
-            gap: 52px;
-            font-size: 15px;
-            color: #A68B6E;
+            gap: 40px;
+            font-size: 14px;
+            color: #A99F8D;
             flex-wrap: wrap;
-            border-top: 1px solid rgba(212, 175, 55, 0.03);
-            padding-top: 20px;
-            margin-top: 10px;
-            position: relative;
+            padding-top: 14px;
+            border-top: 1px solid rgba(198, 161, 91, 0.04);
+        }
+
+        .total-box .parts span {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .total-box .parts span+span::before {
+            content: '';
+            display: inline-block;
+            width: 1px;
+            height: 14px;
+            background: rgba(198, 161, 91, 0.12);
+            margin-left: 16px;
         }
 
         .total-box .parts strong {
-            color: #D4AF37;
+            color: #C6A15B;
             font-weight: 500;
-            letter-spacing: 0.6px;
+            letter-spacing: 0.3px;
         }
 
+        /* ===== PROFIT ROW ===== */
         .row-2 {
             display: grid;
             grid-template-columns: 1fr 1fr;
-            gap: 24px;
-            margin-bottom: 30px;
+            gap: 32px;
+            margin-bottom: 36px;
         }
 
         .profit-box {
-            background: rgba(12, 9, 7, 0.6);
-            backdrop-filter: blur(16px);
-            border-radius: 44px;
-            padding: 30px 36px;
-            border: 1px solid rgba(212, 175, 55, 0.03);
-            box-shadow: 0 16px 48px -16px rgba(0,0,0,0.8), inset 0 1px 0 rgba(212, 175, 55, 0.03);
-            transition: 0.3s ease;
+            padding: 20px 0 16px 0;
+            border-bottom: 1px solid rgba(198, 161, 91, 0.05);
             position: relative;
-            overflow: hidden;
-        }
-
-        .profit-box::before {
-            content: '';
-            position: absolute;
-            top: -30%;
-            right: -30%;
-            width: 160%;
-            height: 160%;
-            background: radial-gradient(circle at 70% 30%, rgba(212, 175, 55, 0.015), transparent 70%);
-            pointer-events: none;
-        }
-
-        .profit-box:hover {
-            border-color: rgba(212, 175, 55, 0.06);
-            box-shadow: 0 20px 56px -16px rgba(0,0,0,0.9), inset 0 1px 0 rgba(212, 175, 55, 0.05);
         }
 
         .profit-box .title {
-            font-size: 12px;
-            letter-spacing: 3px;
-            color: #A68B6E;
+            font-size: 11px;
+            letter-spacing: 2.5px;
+            color: #8D7447;
             text-transform: uppercase;
-            margin-bottom: 10px;
+            margin-bottom: 6px;
             font-weight: 400;
-            position: relative;
         }
 
         .profit-box .number {
-            font-size: 44px;
-            font-weight: 600;
-            color: #F5EFE6;
-            letter-spacing: -0.5px;
-            position: relative;
+            font-size: 38px;
+            font-weight: 500;
+            color: #F1EBDD;
+            letter-spacing: -0.3px;
         }
 
         .profit-box .sub {
             font-size: 14px;
-            color: #A68B6E;
-            margin-top: 12px;
+            color: #A99F8D;
+            margin-top: 10px;
             display: flex;
             flex-wrap: wrap;
-            gap: 12px 30px;
-            position: relative;
+            gap: 8px 28px;
         }
 
         .profit-box .sub strong {
             font-weight: 500;
-            color: #D4AF37;
+            color: #C6A15B;
         }
 
-        /* tables */
+        /* ===== TABLES ===== */
         .table-wrap {
-            background: rgba(12, 9, 7, 0.6);
-            backdrop-filter: blur(16px);
-            border-radius: 44px;
-            padding: 30px 36px;
-            border: 1px solid rgba(212, 175, 55, 0.03);
-            margin-bottom: 30px;
+            padding: 24px 0 20px 0;
+            margin-bottom: 32px;
+            border-bottom: 1px solid rgba(198, 161, 91, 0.04);
             overflow-x: auto;
-            box-shadow: 0 16px 48px -16px rgba(0,0,0,0.8), inset 0 1px 0 rgba(212, 175, 55, 0.03);
-            transition: 0.3s ease;
-            position: relative;
-        }
-
-        .table-wrap::before {
-            content: '';
-            position: absolute;
-            top: -20%;
-            left: -20%;
-            width: 140%;
-            height: 140%;
-            background: radial-gradient(circle at 20% 80%, rgba(212, 175, 55, 0.01), transparent 70%);
-            pointer-events: none;
-        }
-
-        .table-wrap:hover {
-            border-color: rgba(212, 175, 55, 0.06);
         }
 
         .table-wrap .title {
-            font-size: 15px;
-            font-weight: 500;
-            color: #D4AF37;
-            letter-spacing: 1.5px;
-            margin-bottom: 22px;
-            display: flex;
-            align-items: center;
-            gap: 16px;
-            position: relative;
-            text-shadow: 0 0 30px rgba(212, 175, 55, 0.02);
+            font-size: 13px;
+            font-weight: 400;
+            color: #C6A15B;
+            letter-spacing: 2px;
+            margin-bottom: 18px;
+            text-transform: uppercase;
         }
 
         table {
             width: 100%;
             border-collapse: collapse;
-            font-size: 14px;
+            font-size: 13px;
             min-width: 620px;
-            position: relative;
         }
 
         th {
             text-align: right;
-            padding: 14px 18px 12px 18px;
-            color: #A68B6E;
-            font-weight: 500;
+            padding: 10px 12px 8px 12px;
+            color: #8D7447;
+            font-weight: 400;
             letter-spacing: 1px;
-            border-bottom: 1px solid rgba(212, 175, 55, 0.03);
+            border-bottom: 1px solid rgba(198, 161, 91, 0.06);
             white-space: nowrap;
-            font-size: 11px;
+            font-size: 10px;
             text-transform: uppercase;
         }
 
         td {
-            padding: 16px 18px;
-            border-bottom: 1px solid rgba(255, 255, 255, 0.01);
+            padding: 14px 12px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.02);
             font-size: 13px;
-            color: #EBE2D7;
+            color: #F1EBDD;
         }
 
         tr:last-child td {
             border-bottom: none;
         }
 
+        tr:hover td {
+            background: rgba(198, 161, 91, 0.02);
+        }
+
         .asset-name {
-            color: #D4AF37;
-            font-weight: 600;
+            color: #C6A15B;
+            font-weight: 500;
+            letter-spacing: 0.3px;
+        }
+
+        .positive {
+            color: #AFC7A0;
+        }
+
+        .negative {
+            color: #C98F8F;
+        }
+
+        .text-muted {
+            color: #665F52;
+        }
+
+        .badge-buy {
+            color: #AFC7A0;
+            font-weight: 400;
+            font-size: 12px;
             letter-spacing: 0.5px;
         }
 
-        .positive { color: #B8D9A6; font-weight: 500; }
-        .negative { color: #E6A4A4; font-weight: 500; }
-        .text-muted { color: #8A7A64; }
-
-        .badge-buy {
-            color: #B8D9A6;
-            font-weight: 600;
-            background: rgba(184, 217, 166, 0.04);
-            padding: 4px 18px;
-            border-radius: 60px;
-            font-size: 12px;
-            display: inline-block;
-            border: 1px solid rgba(184, 217, 166, 0.03);
-        }
-
         .badge-sell {
-            color: #E6A4A4;
-            font-weight: 600;
-            background: rgba(230, 164, 164, 0.04);
-            padding: 4px 18px;
-            border-radius: 60px;
+            color: #C98F8F;
+            font-weight: 400;
             font-size: 12px;
-            display: inline-block;
-            border: 1px solid rgba(230, 164, 164, 0.03);
+            letter-spacing: 0.5px;
         }
 
-        .warning { color: #D4A373; font-weight: 500; }
+        .warning {
+            color: #C6A15B;
+            font-weight: 400;
+        }
 
         .reconcile-box {
-            background: rgba(212, 175, 55, 0.03);
-            border: 1px solid rgba(212, 175, 55, 0.05);
-            border-radius: 36px;
-            padding: 18px 30px;
-            margin: 8px 0 24px;
-            font-size: 14px;
-            backdrop-filter: blur(4px);
-            color: #C9B28A;
-            box-shadow: inset 0 0 40px rgba(212, 175, 55, 0.01);
+            padding: 14px 0;
+            margin: 4px 0 20px 0;
+            border-top: 1px solid rgba(198, 161, 91, 0.06);
+            border-bottom: 1px solid rgba(198, 161, 91, 0.06);
+            font-size: 13px;
+            color: #A99F8D;
         }
 
-        /* chart */
+        /* ===== CHART ===== */
         .chart-container {
-            background: rgba(12, 9, 7, 0.6);
-            backdrop-filter: blur(16px);
-            border-radius: 44px;
-            padding: 30px 36px;
-            border: 1px solid rgba(212, 175, 55, 0.03);
-            margin-bottom: 30px;
+            padding: 24px 0 16px 0;
+            margin-bottom: 24px;
+            border-bottom: 1px solid rgba(198, 161, 91, 0.04);
             overflow-x: auto;
-            box-shadow: 0 16px 48px -16px rgba(0,0,0,0.8), inset 0 1px 0 rgba(212, 175, 55, 0.03);
-            transition: 0.3s ease;
-            position: relative;
-        }
-
-        .chart-container::before {
-            content: '';
-            position: absolute;
-            top: -10%;
-            right: -10%;
-            width: 120%;
-            height: 120%;
-            background: radial-gradient(circle at 80% 20%, rgba(212, 175, 55, 0.01), transparent 70%);
-            pointer-events: none;
-        }
-
-        .chart-container:hover {
-            border-color: rgba(212, 175, 55, 0.06);
         }
 
         .chart-container .title {
-            font-size: 15px;
-            font-weight: 500;
-            color: #D4AF37;
-            letter-spacing: 1.5px;
-            margin-bottom: 20px;
-            position: relative;
+            font-size: 13px;
+            font-weight: 400;
+            color: #C6A15B;
+            letter-spacing: 2px;
+            margin-bottom: 18px;
+            text-transform: uppercase;
         }
 
         .chart-container svg {
             width: 100%;
             height: auto;
             display: block;
-            background: #0b0806;
-            border-radius: 32px;
-            min-height: 320px;
-            border: 1px solid rgba(212, 175, 55, 0.02);
-            box-shadow: inset 0 0 80px rgba(0,0,0,0.5);
+            background: #080706;
+            border-radius: 12px;
+            min-height: 300px;
+            border: 1px solid rgba(198, 161, 91, 0.04);
         }
 
+        /* ===== RESPONSIVE ===== */
         @media (max-width: 768px) {
-            .row-2 { grid-template-columns: 1fr; }
-            .total-box .amount { font-size: 36px; }
-            .profit-box .number { font-size: 32px; }
-            .header { padding: 12px 20px; border-radius: 60px; }
-            .logo { font-size: 20px; letter-spacing: 4px; }
-            .total-box { padding: 28px 24px 24px; }
-            .profit-box, .table-wrap, .chart-container { padding: 22px 20px; }
+            body {
+                padding: 20px 16px;
+            }
+
+            .row-2 {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+
+            .total-box .amount {
+                font-size: 40px;
+            }
+
+            .profit-box .number {
+                font-size: 30px;
+            }
+
+            .header {
+                padding: 6px 0 12px 0;
+            }
+
+            .logo {
+                font-size: 18px;
+                letter-spacing: 4px;
+            }
+
+            .logo img {
+                height: 32px;
+            }
+
+            .total-box .parts {
+                gap: 20px;
+                font-size: 13px;
+            }
+
+            .total-box .parts span+span::before {
+                margin-left: 10px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .total-box .amount {
+                font-size: 32px;
+            }
+
+            .profit-box .number {
+                font-size: 26px;
+            }
+
+            .total-box .parts {
+                flex-direction: column;
+                gap: 6px;
+            }
+
+            .total-box .parts span+span::before {
+                display: none;
+            }
         }
     </style>
 </head>
 <body>
     <div class="container">
 
+        <!-- ===== HEADER ===== -->
         <div class="header">
             <div class="logo">
                 <img src="https://uploadkon.ir/uploads/63d008_26MSSM.png" alt="MSSM" onerror="this.style.display='none'">
-                
+               
             </div>
             <div class="date-badge" id="dateDisplay"></div>
         </div>
 
+        <!-- ===== TOTAL WEALTH ===== -->
         <div class="total-box">
             <div class="label">سرمایه کل · TOTAL WEALTH</div>
             <div class="amount" id="totalCapital">۰ IRT</div>
@@ -420,6 +397,7 @@
             </div>
         </div>
 
+        <!-- ===== PROFIT ROW ===== -->
         <div class="row-2">
             <div class="profit-box">
                 <div class="title">MSSM-PROFIT · سود/زیان معاملات</div>
@@ -437,8 +415,10 @@
             </div>
         </div>
 
+        <!-- ===== RECONCILIATION ===== -->
         <div id="reconcileWarning" class="reconcile-box" style="display:none;"></div>
 
+        <!-- ===== ASSET TABLE ===== -->
         <div class="table-wrap">
             <div class="title">📊 دارایی‌های جاری · CURRENT HOLDINGS</div>
             <table>
@@ -456,6 +436,7 @@
             </table>
         </div>
 
+        <!-- ===== TRANSACTION TABLE ===== -->
         <div class="table-wrap">
             <div class="title">📜 تاریخچه معاملات · TRADE LOG</div>
             <table>
@@ -477,10 +458,11 @@
             </table>
         </div>
 
+        <!-- ===== CHART ===== -->
         <div class="chart-container">
             <div class="title">📈 نمودار معاملاتی · TRADE CHART</div>
             <svg viewBox="0 0 900 400" id="chartSvg">
-                <rect x="0" y="0" width="900" height="400" fill="#0b0806" rx="20" />
+                <rect x="0" y="0" width="900" height="400" fill="#080706" rx="8" />
                 <g id="chartGrid"></g>
                 <g id="chartCandles"></g>
                 <g id="chartMarkers"></g>
@@ -553,7 +535,7 @@
         };
 
         // =============================================================
-        //  ENGINE
+        //  ENGINE (دست نخورده)
         // =============================================================
         function formatNum(n) {
             return Number(n).toLocaleString('fa-IR') + ' IRT';
@@ -783,7 +765,7 @@
             tbody.innerHTML = '';
             if (assetRows.length === 0) {
                 tbody.innerHTML =
-                    `<tr><td colspan="6" style="text-align:center;color:#8A7A64;padding:18px;">هیچ دارایی در اختیار نیست</td></tr>`;
+                    `<tr><td colspan="6" style="text-align:center;color:#665F52;padding:16px;">هیچ دارایی در اختیار نیست</td></tr>`;
             } else {
                 assetRows.forEach(row => {
                     const plClass = row.pl >= 0 ? 'positive' : 'negative';
@@ -806,13 +788,13 @@
             txBody.innerHTML = '';
             if (transactions.length === 0) {
                 txBody.innerHTML =
-                    `<tr><td colspan="10" style="text-align:center;color:#8A7A64;padding:18px;">هیچ معامله‌ای ثبت نشده</td></tr>`;
+                    `<tr><td colspan="10" style="text-align:center;color:#665F52;padding:16px;">هیچ معامله‌ای ثبت نشده</td></tr>`;
             } else {
                 transactions.forEach(tx => {
                     const tr = document.createElement('tr');
                     const isBuy = tx.type === 'BUY';
                     const typeClass = isBuy ? 'badge-buy' : 'badge-sell';
-                    const typeText = isBuy ? 'خرید' : 'فروش';
+                    const typeText = isBuy ? 'BUY' : 'SELL';
                     const profitClass = tx.profit >= 0 ? 'positive' : 'negative';
                     const profitText = tx.profit !== 0 ? (tx.profit >= 0 ? '+' : '') + formatNum(tx.profit) : '—';
                     const statusClass = tx.status === 'VALID' ? 'positive' : 'warning';
@@ -845,7 +827,7 @@
         }
 
         // =============================================================
-        //  CHART ENGINE
+        //  CHART ENGINE (دست نخورده، فقط ظاهر SVG عوض شده)
         // =============================================================
         function renderChart(transactions, marketPrices) {
             const gridGroup = document.getElementById('chartGrid');
@@ -863,7 +845,7 @@
                 text.setAttribute('x', '450');
                 text.setAttribute('y', '200');
                 text.setAttribute('text-anchor', 'middle');
-                text.setAttribute('fill', '#8A7A64');
+                text.setAttribute('fill', '#665F52');
                 text.setAttribute('font-size', '14');
                 text.textContent = 'هیچ داده‌ای برای نمایش وجود ندارد';
                 candleGroup.appendChild(text);
@@ -894,7 +876,7 @@
 
             const width = 900,
                 height = 400;
-            const padding = { top: 40, bottom: 50, left: 60, right: 30 };
+            const padding = { top: 36, bottom: 44, left: 56, right: 28 };
             const chartWidth = width - padding.left - padding.right;
             const chartHeight = height - padding.top - padding.bottom;
 
@@ -907,7 +889,7 @@
             const range = maxPrice - minPrice || 1;
             const priceScale = chartHeight / range;
 
-            const candleWidth = Math.min(20, chartWidth / candles.length * 0.6);
+            const candleWidth = Math.min(18, chartWidth / candles.length * 0.5);
             const spacing = chartWidth / candles.length;
 
             // grid
@@ -918,8 +900,8 @@
                 line.setAttribute('y1', y);
                 line.setAttribute('x2', width - padding.right);
                 line.setAttribute('y2', y);
-                line.setAttribute('stroke', '#2A1F16');
-                line.setAttribute('stroke-width', '0.6');
+                line.setAttribute('stroke', '#1A1714');
+                line.setAttribute('stroke-width', '0.5');
                 gridGroup.appendChild(line);
 
                 const priceVal = maxPrice - (i / 5) * range;
@@ -927,7 +909,7 @@
                 label.setAttribute('x', padding.left - 8);
                 label.setAttribute('y', y + 4);
                 label.setAttribute('text-anchor', 'end');
-                label.setAttribute('fill', '#8A7A64');
+                label.setAttribute('fill', '#665F52');
                 label.setAttribute('font-size', '10');
                 label.textContent = priceVal.toFixed(0);
                 labelGroup.appendChild(label);
@@ -942,7 +924,7 @@
                 const lowY = padding.top + chartHeight - (c.low - minPrice) * priceScale;
 
                 const isBullish = c.close >= c.open;
-                const color = isBullish ? '#B8D9A6' : '#E6A4A4';
+                const color = isBullish ? '#AFC7A0' : '#C98F8F';
 
                 const rect = document.createElementNS('http://www.w3.org/2000/svg', 'rect');
                 rect.setAttribute('x', x);
@@ -950,7 +932,7 @@
                 rect.setAttribute('width', candleWidth);
                 rect.setAttribute('height', Math.max(2, Math.abs(closeY - openY)));
                 rect.setAttribute('fill', color);
-                rect.setAttribute('opacity', '0.8');
+                rect.setAttribute('opacity', '0.7');
                 candleGroup.appendChild(rect);
 
                 if (c.high > Math.max(c.open, c.close)) {
@@ -960,7 +942,7 @@
                     line.setAttribute('x2', x + candleWidth / 2);
                     line.setAttribute('y2', isBullish ? openY : closeY);
                     line.setAttribute('stroke', color);
-                    line.setAttribute('stroke-width', '1');
+                    line.setAttribute('stroke-width', '0.8');
                     candleGroup.appendChild(line);
                 }
                 if (c.low < Math.min(c.open, c.close)) {
@@ -970,7 +952,7 @@
                     line.setAttribute('x2', x + candleWidth / 2);
                     line.setAttribute('y2', lowY);
                     line.setAttribute('stroke', color);
-                    line.setAttribute('stroke-width', '1');
+                    line.setAttribute('stroke-width', '0.8');
                     candleGroup.appendChild(line);
                 }
 
@@ -979,7 +961,7 @@
                     label.setAttribute('x', x + candleWidth / 2);
                     label.setAttribute('y', height - 12);
                     label.setAttribute('text-anchor', 'middle');
-                    label.setAttribute('fill', '#8A7A64');
+                    label.setAttribute('fill', '#665F52');
                     label.setAttribute('font-size', '9');
                     label.textContent = c.time.slice(5);
                     labelGroup.appendChild(label);
@@ -997,26 +979,26 @@
 
                 const x = padding.left + idxInCandles * spacing + spacing / 2;
                 const isBuy = tx.type === 'BUY';
-                const color = isBuy ? '#B8D9A6' : '#E6A4A4';
+                const color = isBuy ? '#AFC7A0' : '#C98F8F';
 
                 const tri = document.createElementNS('http://www.w3.org/2000/svg', 'polygon');
                 if (isBuy) {
-                    tri.setAttribute('points', `${x-10},${y+8} ${x+10},${y+8} ${x},${y-10}`);
+                    tri.setAttribute('points', `${x-8},${y+6} ${x+8},${y+6} ${x},${y-8}`);
                 } else {
-                    tri.setAttribute('points', `${x-10},${y-8} ${x+10},${y-8} ${x},${y+10}`);
+                    tri.setAttribute('points', `${x-8},${y-6} ${x+8},${y-6} ${x},${y+8}`);
                 }
                 tri.setAttribute('fill', color);
-                tri.setAttribute('opacity', '0.9');
+                tri.setAttribute('opacity', '0.8');
                 markerGroup.appendChild(tri);
 
                 const circle = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
                 circle.setAttribute('cx', x);
                 circle.setAttribute('cy', y);
-                circle.setAttribute('r', '18');
+                circle.setAttribute('r', '14');
                 circle.setAttribute('fill', 'none');
                 circle.setAttribute('stroke', color);
-                circle.setAttribute('stroke-width', '1.5');
-                circle.setAttribute('opacity', '0.3');
+                circle.setAttribute('stroke-width', '1');
+                circle.setAttribute('opacity', '0.2');
                 markerGroup.appendChild(circle);
 
                 const title = document.createElementNS('http://www.w3.org/2000/svg', 'title');
@@ -1033,16 +1015,16 @@
                 line.setAttribute('y1', lastY);
                 line.setAttribute('x2', width - padding.right);
                 line.setAttribute('y2', lastY);
-                line.setAttribute('stroke', '#D4AF37');
-                line.setAttribute('stroke-width', '1');
-                line.setAttribute('stroke-dasharray', '4,4');
-                line.setAttribute('opacity', '0.5');
+                line.setAttribute('stroke', '#C6A15B');
+                line.setAttribute('stroke-width', '0.8');
+                line.setAttribute('stroke-dasharray', '3,4');
+                line.setAttribute('opacity', '0.4');
                 gridGroup.appendChild(line);
 
                 const label = document.createElementNS('http://www.w3.org/2000/svg', 'text');
                 label.setAttribute('x', width - padding.right + 4);
                 label.setAttribute('y', lastY + 4);
-                label.setAttribute('fill', '#D4AF37');
+                label.setAttribute('fill', '#C6A15B');
                 label.setAttribute('font-size', '10');
                 label.textContent = last.close.toFixed(0);
                 labelGroup.appendChild(label);
@@ -1053,7 +1035,7 @@
         //  INIT
         // =============================================================
         render();
-        console.log('✅ MSSM · Sanctum Edition loaded');
+        console.log('✅ MSSM · Royal Ledger loaded');
         console.log('📊 Spot = 39,145,922 IRT');
     </script>
 </body>
