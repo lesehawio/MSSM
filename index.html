@@ -2,7 +2,7 @@
 <html lang="fa" dir="rtl">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
     <title>MSSM · Royal Ledger</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -12,22 +12,26 @@
             margin: 0;
             padding: 0;
             box-sizing: border-box;
+            -webkit-tap-highlight-color: transparent;
         }
 
         body {
             font-family: 'Inter', -apple-system, sans-serif;
             background: #050403;
             min-height: 100vh;
-            padding: 32px 24px;
+            padding: 16px 12px;
             display: flex;
             justify-content: center;
             background-image: radial-gradient(ellipse at 50% 0%, rgba(198, 161, 91, 0.04) 0%, transparent 60%);
             color: #F1EBDD;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
         }
 
         .container {
-            max-width: 1360px;
+            max-width: 480px;
             width: 100%;
+            margin: 0 auto;
         }
 
         /* ===== HEADER ===== */
@@ -35,53 +39,53 @@
             display: flex;
             justify-content: space-between;
             align-items: center;
-            margin-bottom: 48px;
-            padding: 10px 0 16px 0;
-            border-bottom: 1px solid rgba(198, 161, 91, 0.10);
+            margin-bottom: 28px;
+            padding: 8px 0 14px 0;
+            border-bottom: 1px solid rgba(198, 161, 91, 0.08);
             flex-wrap: wrap;
-            gap: 12px;
+            gap: 8px;
         }
 
         .logo {
-            font-size: 22px;
+            font-size: 18px;
             font-weight: 500;
-            letter-spacing: 8px;
+            letter-spacing: 4px;
             color: #C6A15B;
             display: flex;
             align-items: center;
-            gap: 16px;
+            gap: 10px;
         }
 
         .logo img {
-            height: 40px;
+            height: 32px;
             width: auto;
-            border-radius: 6px;
-            filter: drop-shadow(0 0 20px rgba(198, 161, 91, 0.05));
+            border-radius: 4px;
+            filter: drop-shadow(0 0 16px rgba(198, 161, 91, 0.04));
         }
 
         .logo span {
             font-weight: 300;
             opacity: 0.15;
-            margin-right: 4px;
-            font-size: 18px;
+            margin-right: 2px;
+            font-size: 14px;
             color: #A99F8D;
         }
 
         .date-badge {
-            font-size: 13px;
+            font-size: 11px;
             font-weight: 400;
             color: #A99F8D;
-            letter-spacing: 0.5px;
-            padding: 6px 0;
-            border-bottom: 1px solid rgba(198, 161, 91, 0.08);
-            line-height: 1.6;
+            letter-spacing: 0.3px;
+            padding: 4px 0;
+            border-bottom: 1px solid rgba(198, 161, 91, 0.06);
+            line-height: 1.5;
         }
 
         /* ===== TOTAL WEALTH ===== */
         .total-box {
-            padding: 24px 0 28px 0;
-            margin-bottom: 36px;
-            border-bottom: 1px solid rgba(198, 161, 91, 0.06);
+            padding: 18px 0 22px 0;
+            margin-bottom: 28px;
+            border-bottom: 1px solid rgba(198, 161, 91, 0.05);
             position: relative;
         }
 
@@ -90,97 +94,102 @@
             position: absolute;
             bottom: -1px;
             left: 0;
-            width: 120px;
+            width: 80px;
             height: 1px;
-            background: linear-gradient(90deg, rgba(198, 161, 91, 0.2), transparent);
+            background: linear-gradient(90deg, rgba(198, 161, 91, 0.15), transparent);
         }
 
         .total-box .label {
-            font-size: 11px;
-            letter-spacing: 4px;
+            font-size: 10px;
+            letter-spacing: 3px;
             text-transform: uppercase;
             color: #8D7447;
             font-weight: 400;
-            margin-bottom: 6px;
+            margin-bottom: 4px;
         }
 
         .total-box .amount {
-            font-size: 62px;
+            font-size: 40px;
             font-weight: 500;
             color: #F1EBDD;
-            letter-spacing: -0.5px;
+            letter-spacing: -0.3px;
             line-height: 1.1;
-            margin: 4px 0 16px 0;
+            margin: 2px 0 12px 0;
+            word-break: break-word;
         }
 
         .total-box .parts {
             display: flex;
-            gap: 40px;
-            font-size: 14px;
+            gap: 16px;
+            font-size: 12px;
             color: #A99F8D;
             flex-wrap: wrap;
-            padding-top: 14px;
-            border-top: 1px solid rgba(198, 161, 91, 0.04);
+            padding-top: 12px;
+            border-top: 1px solid rgba(198, 161, 91, 0.03);
         }
 
         .total-box .parts span {
             display: flex;
             align-items: center;
-            gap: 6px;
+            gap: 4px;
+            flex: 1 1 auto;
+            min-width: 80px;
         }
 
         .total-box .parts span+span::before {
             content: '';
             display: inline-block;
             width: 1px;
-            height: 14px;
-            background: rgba(198, 161, 91, 0.12);
-            margin-left: 16px;
+            height: 12px;
+            background: rgba(198, 161, 91, 0.08);
+            margin-left: 10px;
         }
 
         .total-box .parts strong {
             color: #C6A15B;
             font-weight: 500;
-            letter-spacing: 0.3px;
+            letter-spacing: 0.2px;
+            font-size: 12px;
         }
 
         /* ===== PROFIT ROW ===== */
         .row-2 {
             display: grid;
             grid-template-columns: 1fr 1fr;
-            gap: 32px;
-            margin-bottom: 36px;
+            gap: 16px;
+            margin-bottom: 28px;
         }
 
         .profit-box {
-            padding: 20px 0 16px 0;
-            border-bottom: 1px solid rgba(198, 161, 91, 0.05);
+            padding: 16px 0 14px 0;
+            border-bottom: 1px solid rgba(198, 161, 91, 0.04);
             position: relative;
         }
 
         .profit-box .title {
-            font-size: 11px;
-            letter-spacing: 2.5px;
+            font-size: 9px;
+            letter-spacing: 2px;
             color: #8D7447;
             text-transform: uppercase;
-            margin-bottom: 6px;
+            margin-bottom: 4px;
             font-weight: 400;
         }
 
         .profit-box .number {
-            font-size: 38px;
+            font-size: 26px;
             font-weight: 500;
             color: #F1EBDD;
-            letter-spacing: -0.3px;
+            letter-spacing: -0.2px;
+            word-break: break-word;
         }
 
         .profit-box .sub {
-            font-size: 14px;
+            font-size: 11px;
             color: #A99F8D;
-            margin-top: 10px;
+            margin-top: 6px;
             display: flex;
             flex-wrap: wrap;
-            gap: 8px 28px;
+            gap: 4px 12px;
         }
 
         .profit-box .sub strong {
@@ -190,45 +199,47 @@
 
         /* ===== TABLES ===== */
         .table-wrap {
-            padding: 24px 0 20px 0;
-            margin-bottom: 32px;
-            border-bottom: 1px solid rgba(198, 161, 91, 0.04);
+            padding: 18px 0 16px 0;
+            margin-bottom: 24px;
+            border-bottom: 1px solid rgba(198, 161, 91, 0.03);
             overflow-x: auto;
+            -webkit-overflow-scrolling: touch;
         }
 
         .table-wrap .title {
-            font-size: 13px;
+            font-size: 11px;
             font-weight: 400;
             color: #C6A15B;
-            letter-spacing: 2px;
-            margin-bottom: 18px;
+            letter-spacing: 1.5px;
+            margin-bottom: 14px;
             text-transform: uppercase;
         }
 
         table {
             width: 100%;
             border-collapse: collapse;
-            font-size: 13px;
-            min-width: 620px;
+            font-size: 12px;
+            min-width: 320px;
         }
 
         th {
             text-align: right;
-            padding: 10px 12px 8px 12px;
+            padding: 8px 8px 6px 8px;
             color: #8D7447;
             font-weight: 400;
-            letter-spacing: 1px;
-            border-bottom: 1px solid rgba(198, 161, 91, 0.06);
+            letter-spacing: 0.8px;
+            border-bottom: 1px solid rgba(198, 161, 91, 0.05);
             white-space: nowrap;
-            font-size: 10px;
+            font-size: 9px;
             text-transform: uppercase;
         }
 
         td {
-            padding: 14px 12px;
-            border-bottom: 1px solid rgba(255, 255, 255, 0.02);
-            font-size: 13px;
+            padding: 10px 8px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.015);
+            font-size: 12px;
             color: #F1EBDD;
+            word-break: break-word;
         }
 
         tr:last-child td {
@@ -236,13 +247,13 @@
         }
 
         tr:hover td {
-            background: rgba(198, 161, 91, 0.02);
+            background: rgba(198, 161, 91, 0.015);
         }
 
         .asset-name {
             color: #C6A15B;
             font-weight: 500;
-            letter-spacing: 0.3px;
+            letter-spacing: 0.2px;
         }
 
         .positive {
@@ -260,15 +271,15 @@
         .badge-buy {
             color: #AFC7A0;
             font-weight: 400;
-            font-size: 12px;
-            letter-spacing: 0.5px;
+            font-size: 11px;
+            letter-spacing: 0.3px;
         }
 
         .badge-sell {
             color: #C98F8F;
             font-weight: 400;
-            font-size: 12px;
-            letter-spacing: 0.5px;
+            font-size: 11px;
+            letter-spacing: 0.3px;
         }
 
         .warning {
@@ -277,100 +288,115 @@
         }
 
         .reconcile-box {
-            padding: 14px 0;
-            margin: 4px 0 20px 0;
-            border-top: 1px solid rgba(198, 161, 91, 0.06);
-            border-bottom: 1px solid rgba(198, 161, 91, 0.06);
-            font-size: 13px;
+            padding: 12px 0;
+            margin: 4px 0 16px 0;
+            border-top: 1px solid rgba(198, 161, 91, 0.05);
+            border-bottom: 1px solid rgba(198, 161, 91, 0.05);
+            font-size: 12px;
             color: #A99F8D;
         }
 
-        /* ===== CHART ===== */
-        .chart-container {
-            padding: 24px 0 16px 0;
-            margin-bottom: 24px;
-            border-bottom: 1px solid rgba(198, 161, 91, 0.04);
-            overflow-x: auto;
-        }
-
-        .chart-container .title {
-            font-size: 13px;
-            font-weight: 400;
-            color: #C6A15B;
-            letter-spacing: 2px;
-            margin-bottom: 18px;
-            text-transform: uppercase;
-        }
-
-        .chart-container svg {
-            width: 100%;
-            height: auto;
-            display: block;
-            background: #080706;
-            border-radius: 12px;
-            min-height: 300px;
-            border: 1px solid rgba(198, 161, 91, 0.04);
-        }
-
         /* ===== RESPONSIVE ===== */
-        @media (max-width: 768px) {
+        @media (max-width: 380px) {
             body {
-                padding: 20px 16px;
+                padding: 12px 8px;
             }
 
-            .row-2 {
-                grid-template-columns: 1fr;
-                gap: 20px;
-            }
-
-            .total-box .amount {
-                font-size: 40px;
-            }
-
-            .profit-box .number {
-                font-size: 30px;
-            }
-
-            .header {
-                padding: 6px 0 12px 0;
-            }
-
-            .logo {
-                font-size: 18px;
-                letter-spacing: 4px;
-            }
-
-            .logo img {
-                height: 32px;
-            }
-
-            .total-box .parts {
-                gap: 20px;
-                font-size: 13px;
-            }
-
-            .total-box .parts span+span::before {
-                margin-left: 10px;
-            }
-        }
-
-        @media (max-width: 480px) {
             .total-box .amount {
                 font-size: 32px;
             }
 
             .profit-box .number {
-                font-size: 26px;
+                font-size: 22px;
             }
 
             .total-box .parts {
-                flex-direction: column;
-                gap: 6px;
+                gap: 10px;
+                font-size: 11px;
             }
 
-            .total-box .parts span+span::before {
-                display: none;
+            .total-box .parts strong {
+                font-size: 11px;
             }
+
+            .row-2 {
+                gap: 12px;
+            }
+
+            table {
+                font-size: 11px;
+                min-width: 280px;
+            }
+
+            th {
+                font-size: 8px;
+                padding: 6px 6px 4px 6px;
+            }
+
+            td {
+                padding: 8px 6px;
+                font-size: 11px;
+            }
+        }
+
+        @media (min-width: 600px) {
+            body {
+                padding: 32px 24px;
+            }
+
+            .container {
+                max-width: 720px;
+            }
+
+            .total-box .amount {
+                font-size: 52px;
+            }
+
+            .profit-box .number {
+                font-size: 34px;
+            }
+
+            .logo {
+                font-size: 22px;
+            }
+
+            .logo img {
+                height: 40px;
+            }
+        }
+
+        @media (min-width: 1024px) {
+            .container {
+                max-width: 1000px;
+            }
+
+            .total-box .amount {
+                font-size: 62px;
+            }
+
+            .profit-box .number {
+                font-size: 38px;
+            }
+
+            table {
+                font-size: 13px;
+                min-width: 400px;
+            }
+        }
+
+        /* ===== SCROLLBAR ===== */
+        .table-wrap::-webkit-scrollbar {
+            height: 3px;
+        }
+
+        .table-wrap::-webkit-scrollbar-track {
+            background: rgba(198, 161, 91, 0.02);
+            border-radius: 10px;
+        }
+
+        .table-wrap::-webkit-scrollbar-thumb {
+            background: rgba(198, 161, 91, 0.15);
+            border-radius: 10px;
         }
     </style>
 </head>
@@ -381,7 +407,7 @@
         <div class="header">
             <div class="logo">
                 <img src="https://uploadkon.ir/uploads/63d008_26MSSM.png" alt="MSSM" onerror="this.style.display='none'">
-               
+              
             </div>
             <div class="date-badge" id="dateDisplay"></div>
         </div>
@@ -391,8 +417,8 @@
             <div class="label">سرمایه کل · TOTAL WEALTH</div>
             <div class="amount" id="totalCapital">۰ IRT</div>
             <div class="parts">
-                <span>اسپات <strong id="spotDisplay">۰</strong></span>
                 <span>حساب اصلی <strong id="mainCashDisplay">۰</strong></span>
+                <span>موجودی اسپات <strong id="spotDisplay">۰</strong></span>
                 <span>مازاد <strong id="surplusDisplay">۰</strong></span>
             </div>
         </div>
@@ -400,16 +426,16 @@
         <!-- ===== PROFIT ROW ===== -->
         <div class="row-2">
             <div class="profit-box">
-                <div class="title">MSSM-PROFIT · سود/زیان معاملات</div>
+                <div class="title">سود و زیان · P&L</div>
                 <div class="number" id="profitDisplay">+۰</div>
                 <div class="sub">
-                    <span>واقعی: <strong id="realizedProfitDisplay">+۰</strong></span>
+                    <span>تحقق‌یافته: <strong id="realizedProfitDisplay">+۰</strong></span>
                     <span>تحقق‌نیافته: <strong id="unrealizedProfitDisplay">+۰</strong></span>
                     <span>ROI: <strong id="roiDisplay">+۰%</strong></span>
                 </div>
             </div>
             <div class="profit-box">
-                <div class="title">MSSM-PROFIT 2 · مازاد</div>
+                <div class="title">مازاد · SURPLUS</div>
                 <div class="number" id="surplusProfitDisplay">۱۰٬۰۱۰٬۸۳۳ IRT</div>
                 <div class="sub">سرمایه جداگانه</div>
             </div>
@@ -420,7 +446,7 @@
 
         <!-- ===== ASSET TABLE ===== -->
         <div class="table-wrap">
-            <div class="title">📊 دارایی‌های جاری · CURRENT HOLDINGS</div>
+            <div class="title"> دارایی‌های جاری · CURRENT HOLDINGS</div>
             <table>
                 <thead>
                     <tr>
@@ -438,36 +464,21 @@
 
         <!-- ===== TRANSACTION TABLE ===== -->
         <div class="table-wrap">
-            <div class="title">📜 تاریخچه معاملات · TRADE LOG</div>
+            <div class="title"> تاریخچه معاملات · TRADE LOG</div>
             <table>
                 <thead>
                     <tr>
-                        <th>ID</th>
                         <th>تاریخ</th>
                         <th>ارز</th>
                         <th>نوع</th>
                         <th>تعداد</th>
                         <th>قیمت واحد</th>
                         <th>قیمت کل</th>
-                        <th>موجودی بعد</th>
                         <th>سود/زیان</th>
-                        <th>وضعیت</th>
                     </tr>
                 </thead>
                 <tbody id="transactionBody"></tbody>
             </table>
-        </div>
-
-        <!-- ===== CHART ===== -->
-        <div class="chart-container">
-            <div class="title">📈 نمودار معاملاتی · TRADE CHART</div>
-            <svg viewBox="0 0 900 400" id="chartSvg">
-                <rect x="0" y="0" width="900" height="400" fill="#080706" rx="8" />
-                <g id="chartGrid"></g>
-                <g id="chartCandles"></g>
-                <g id="chartMarkers"></g>
-                <g id="chartLabels"></g>
-            </svg>
         </div>
 
     </div>
@@ -479,8 +490,8 @@
         const RECORDER = {
 
             capital: {
-                spot: 39145922,
                 mainCash: 100000000,
+                spot: 39145922,
                 surplus: 10010833
             },
 
@@ -492,7 +503,6 @@
             },
 
             transactions: [{
-                id: "T001",
                 date: "2026-08-08",
                 asset: "TRX",
                 type: "BUY",
@@ -500,7 +510,6 @@
                 price: 61199,
                 total: 4999958
             }, {
-                id: "T002",
                 date: "2026-08-09",
                 asset: "TRX",
                 type: "SELL",
@@ -508,7 +517,6 @@
                 price: 61642,
                 total: 5018974
             }, {
-                id: "T003",
                 date: "2026-08-09",
                 asset: "ADA",
                 type: "BUY",
@@ -516,7 +524,6 @@
                 price: 36600,
                 total: 4991060
             }, {
-                id: "T004",
                 date: "2026-08-09",
                 asset: "XRP",
                 type: "BUY",
@@ -524,7 +531,6 @@
                 price: 192516,
                 total: 3847947
             }, {
-                id: "T005",
                 date: "2026-08-09",
                 asset: "USDT",
                 type: "BUY",
@@ -535,7 +541,7 @@
         };
 
         // =============================================================
-        //  ENGINE (دست نخورده)
+        //  ENGINE - ساده و شفاف
         // =============================================================
         function formatNum(n) {
             return Number(n).toLocaleString('fa-IR') + ' IRT';
@@ -547,26 +553,24 @@
 
         function calculate() {
             const { capital, transactions, marketPrices } = RECORDER;
-            const baselineSpot = capital.spot;
-
             const errors = [];
-            const ids = new Set();
-            let inventory = {};
-            let spotCash = baselineSpot;
-            let totalRealizedProfit = 0;
-            let totalBuyCost = 0;
-            let totalSellRevenue = 0;
+
+            // موجودی‌های واقعی - مستقیماً از Recorder
+            const mainCash = capital.mainCash;
+            const spotCash = capital.spot;
+            const surplus = capital.surplus;
+            const totalCapital = mainCash + spotCash + surplus;
+
+            // محاسبه موجودی دارایی‌ها از تراکنش‌ها
+            const inventory = {};
             const buyQueue = {};
+            let totalRealizedProfit = 0;
             const txWithDetails = [];
 
             const sorted = [...transactions].sort((a, b) => new Date(a.date) - new Date(b.date));
 
             sorted.forEach((tx, index) => {
                 const txErrors = [];
-
-                if (!tx.id) txErrors.push('Missing ID');
-                else if (ids.has(tx.id)) txErrors.push(`Duplicate ID: ${tx.id}`);
-                else ids.add(tx.id);
 
                 if (!tx.date) txErrors.push('Missing date');
                 if (!tx.asset) txErrors.push('Missing asset');
@@ -576,31 +580,24 @@
                 if (tx.price <= 0) txErrors.push('Invalid price');
 
                 if (txErrors.length > 0) {
-                    errors.push(`Transaction ${tx.id || index+1}: ${txErrors.join(', ')}`);
+                    errors.push(`Transaction ${index+1}: ${txErrors.join(', ')}`);
                 }
 
                 const asset = tx.asset;
-                const spotBefore = spotCash;
 
                 if (tx.type === 'BUY') {
-                    spotCash -= tx.total;
                     inventory[asset] = (inventory[asset] || 0) + tx.quantity;
-                    totalBuyCost += tx.total;
 
                     if (!buyQueue[asset]) buyQueue[asset] = [];
                     buyQueue[asset].push({
                         qty: tx.quantity,
                         cost: tx.total,
                         unitCost: tx.price,
-                        remaining: tx.quantity,
-                        id: tx.id
+                        remaining: tx.quantity
                     });
 
                     txWithDetails.push({
                         ...tx,
-                        inventoryAfter: inventory[asset],
-                        spotBefore: spotBefore,
-                        spotAfter: spotCash,
                         profit: 0,
                         profitPercent: 0,
                         status: txErrors.length === 0 ? 'VALID' : 'WARNING'
@@ -611,9 +608,7 @@
                         txErrors.push(`Not enough ${asset} (have ${inventory[asset] || 0}, want ${tx.quantity})`);
                     }
 
-                    spotCash += tx.total;
                     inventory[asset] = (inventory[asset] || 0) - tx.quantity;
-                    totalSellRevenue += tx.total;
 
                     let profit = 0;
                     let costBasis = 0;
@@ -644,14 +639,11 @@
                     }
 
                     if (txErrors.length > 0) {
-                        errors.push(`Transaction ${tx.id || index+1}: ${txErrors.join(', ')}`);
+                        errors.push(`Transaction ${index+1}: ${txErrors.join(', ')}`);
                     }
 
                     txWithDetails.push({
                         ...tx,
-                        inventoryAfter: inventory[asset] || 0,
-                        spotBefore: spotBefore,
-                        spotAfter: spotCash,
                         profit: profit || 0,
                         profitPercent: costBasis > 0 ? (profit / costBasis) * 100 : 0,
                         status: txErrors.length === 0 ? 'VALID' : 'WARNING'
@@ -659,7 +651,7 @@
                 }
             });
 
-            // unrealized
+            // محاسبه سود تحقق‌نیافته از دارایی‌های فعلی
             let totalUnrealizedProfit = 0;
             let totalHoldingValue = 0;
             const assetRows = [];
@@ -672,12 +664,10 @@
                 const currentValue = qty * price;
 
                 let totalCost = 0;
-                let totalQty = 0;
                 if (buyQueue[asset]) {
                     buyQueue[asset].forEach(item => {
                         if (item.remaining > 0) {
                             totalCost += (item.cost / item.qty) * item.remaining;
-                            totalQty += item.remaining;
                         }
                     });
                 }
@@ -700,15 +690,12 @@
             }
 
             const totalProfit = totalRealizedProfit + totalUnrealizedProfit;
-            const roi = baselineSpot !== 0 ? (totalProfit / baselineSpot) * 100 : 0;
-            const spotEquity = spotCash + totalHoldingValue;
-            const totalCapital = spotEquity + capital.mainCash + capital.surplus;
+            const roi = spotCash !== 0 ? (totalProfit / spotCash) * 100 : 0;
 
             return {
+                mainCash,
                 spotCash,
-                spotEquity,
-                mainCash: capital.mainCash,
-                surplus: capital.surplus,
+                surplus,
                 totalCapital,
                 totalRealizedProfit,
                 totalUnrealizedProfit,
@@ -716,12 +703,9 @@
                 roi,
                 assetRows,
                 transactions: txWithDetails,
-                baselineSpot,
                 errors,
                 inventory,
                 buyQueue,
-                totalBuyCost,
-                totalSellRevenue,
                 marketPrices
             };
         }
@@ -732,17 +716,19 @@
         function render() {
             const state = calculate();
             const {
-                spotCash, spotEquity, mainCash, surplus, totalCapital,
+                mainCash, spotCash, surplus, totalCapital,
                 totalRealizedProfit, totalUnrealizedProfit, totalProfit,
                 roi, assetRows, transactions, errors,
-                inventory, marketPrices
+                marketPrices
             } = state;
 
+            // TOTAL WEALTH
             document.getElementById('totalCapital').textContent = formatNum(totalCapital);
-            document.getElementById('spotDisplay').textContent = formatNum(spotEquity);
             document.getElementById('mainCashDisplay').textContent = formatNum(mainCash);
+            document.getElementById('spotDisplay').textContent = formatNum(spotCash);
             document.getElementById('surplusDisplay').textContent = formatNum(surplus);
 
+            // PROFIT
             const sign = totalProfit >= 0 ? '+' : '';
             document.getElementById('profitDisplay').textContent = sign + formatNum(totalProfit);
             document.getElementById('realizedProfitDisplay').textContent = (totalRealizedProfit >= 0 ? '+' : '') + formatNum(
@@ -752,6 +738,7 @@
             document.getElementById('roiDisplay').textContent = (roi >= 0 ? '+' : '') + roi.toFixed(2) + '%';
             document.getElementById('surplusProfitDisplay').textContent = formatNum(surplus);
 
+            // WARNINGS
             const warningDiv = document.getElementById('reconcileWarning');
             if (errors.length > 0) {
                 warningDiv.style.display = 'block';
@@ -760,12 +747,12 @@
                 warningDiv.style.display = 'none';
             }
 
-            // asset table
+            // ASSET TABLE
             const tbody = document.getElementById('assetBody');
             tbody.innerHTML = '';
             if (assetRows.length === 0) {
                 tbody.innerHTML =
-                    `<tr><td colspan="6" style="text-align:center;color:#665F52;padding:16px;">هیچ دارایی در اختیار نیست</td></tr>`;
+                    `<tr><td colspan="6" style="text-align:center;color:#665F52;padding:14px;">هیچ دارایی در اختیار نیست</td></tr>`;
             } else {
                 assetRows.forEach(row => {
                     const plClass = row.pl >= 0 ? 'positive' : 'negative';
@@ -783,12 +770,12 @@
                 });
             }
 
-            // transaction table
+            // TRANSACTION TABLE (ساده شده)
             const txBody = document.getElementById('transactionBody');
             txBody.innerHTML = '';
             if (transactions.length === 0) {
                 txBody.innerHTML =
-                    `<tr><td colspan="10" style="text-align:center;color:#665F52;padding:16px;">هیچ معامله‌ای ثبت نشده</td></tr>`;
+                    `<tr><td colspan="7" style="text-align:center;color:#665F52;padding:14px;">هیچ معامله‌ای ثبت نشده</td></tr>`;
             } else {
                 transactions.forEach(tx => {
                     const tr = document.createElement('tr');
@@ -797,26 +784,21 @@
                     const typeText = isBuy ? 'BUY' : 'SELL';
                     const profitClass = tx.profit >= 0 ? 'positive' : 'negative';
                     const profitText = tx.profit !== 0 ? (tx.profit >= 0 ? '+' : '') + formatNum(tx.profit) : '—';
-                    const statusClass = tx.status === 'VALID' ? 'positive' : 'warning';
 
                     tr.innerHTML = `
-                        <td class="text-muted">${tx.id || '—'}</td>
                         <td class="text-muted">${tx.date || '—'}</td>
                         <td class="asset-name">${tx.asset}</td>
                         <td><span class="${typeClass}">${typeText}</span></td>
                         <td>${tx.quantity.toFixed(2)}</td>
                         <td>${tx.price ? tx.price.toLocaleString() : '—'}</td>
                         <td>${tx.total ? formatNum(tx.total) : '—'}</td>
-                        <td>${tx.inventoryAfter !== undefined ? tx.inventoryAfter.toFixed(2) : '—'}</td>
                         <td class="${profitClass}">${profitText}</td>
-                        <td class="${statusClass}">${tx.status || '—'}</td>
                     `;
                     txBody.appendChild(tr);
                 });
             }
 
-            renderChart(transactions, marketPrices);
-
+            // DATE
             const now = new Date();
             document.getElementById('dateDisplay').textContent = now.toLocaleDateString('fa-IR', {
                 weekday: 'short',
@@ -827,216 +809,14 @@
         }
 
         // =============================================================
-        //  CHART ENGINE (دست نخورده، فقط ظاهر SVG عوض شده)
-        // =============================================================
-        function renderChart(transactions, marketPrices) {
-            const gridGroup = document.getElementById('chartGrid');
-            const candleGroup = document.getElementById('chartCandles');
-            const markerGroup = document.getElementById('chartMarkers');
-            const labelGroup = document.getElementById('chartLabels');
-
-            gridGroup.innerHTML = '';
-            candleGroup.innerHTML = '';
-            markerGroup.innerHTML = '';
-            labelGroup.innerHTML = '';
-
-            if (transactions.length === 0) {
-                const text = document.createElementNS('http://www.w3.org/2000/svg', 'text');
-                text.setAttribute('x', '450');
-                text.setAttribute('y', '200');
-                text.setAttribute('text-anchor', 'middle');
-                text.setAttribute('fill', '#665F52');
-                text.setAttribute('font-size', '14');
-                text.textContent = 'هیچ داده‌ای برای نمایش وجود ندارد';
-                candleGroup.appendChild(text);
-                return;
-            }
-
-            const sorted = [...transactions].sort((a, b) => new Date(a.date) - new Date(b.date));
-            const candles = [];
-            let currentPrice = 50000;
-
-            sorted.forEach((tx) => {
-                const price = tx.price || currentPrice;
-                const open = currentPrice;
-                const close = price;
-                const high = Math.max(open, close) * (1 + 0.01);
-                const low = Math.min(open, close) * (1 - 0.01);
-                candles.push({
-                    time: tx.date,
-                    open: open,
-                    high: high,
-                    low: low,
-                    close: close,
-                    volume: tx.total || 1000000,
-                    isBuy: tx.type === 'BUY'
-                });
-                currentPrice = price;
-            });
-
-            const width = 900,
-                height = 400;
-            const padding = { top: 36, bottom: 44, left: 56, right: 28 };
-            const chartWidth = width - padding.left - padding.right;
-            const chartHeight = height - padding.top - padding.bottom;
-
-            let minPrice = Infinity,
-                maxPrice = -Infinity;
-            candles.forEach(c => {
-                minPrice = Math.min(minPrice, c.low);
-                maxPrice = Math.max(maxPrice, c.high);
-            });
-            const range = maxPrice - minPrice || 1;
-            const priceScale = chartHeight / range;
-
-            const candleWidth = Math.min(18, chartWidth / candles.length * 0.5);
-            const spacing = chartWidth / candles.length;
-
-            // grid
-            for (let i = 0; i < 6; i++) {
-                const y = padding.top + (i / 5) * chartHeight;
-                const line = document.createElementNS('http://www.w3.org/2000/svg', 'line');
-                line.setAttribute('x1', padding.left);
-                line.setAttribute('y1', y);
-                line.setAttribute('x2', width - padding.right);
-                line.setAttribute('y2', y);
-                line.setAttribute('stroke', '#1A1714');
-                line.setAttribute('stroke-width', '0.5');
-                gridGroup.appendChild(line);
-
-                const priceVal = maxPrice - (i / 5) * range;
-                const label = document.createElementNS('http://www.w3.org/2000/svg', 'text');
-                label.setAttribute('x', padding.left - 8);
-                label.setAttribute('y', y + 4);
-                label.setAttribute('text-anchor', 'end');
-                label.setAttribute('fill', '#665F52');
-                label.setAttribute('font-size', '10');
-                label.textContent = priceVal.toFixed(0);
-                labelGroup.appendChild(label);
-            }
-
-            // candles
-            candles.forEach((c, i) => {
-                const x = padding.left + i * spacing + spacing / 2 - candleWidth / 2;
-                const openY = padding.top + chartHeight - (c.open - minPrice) * priceScale;
-                const closeY = padding.top + chartHeight - (c.close - minPrice) * priceScale;
-                const highY = padding.top + chartHeight - (c.high - minPrice) * priceScale;
-                const lowY = padding.top + chartHeight - (c.low - minPrice) * priceScale;
-
-                const isBullish = c.close >= c.open;
-                const color = isBullish ? '#AFC7A0' : '#C98F8F';
-
-                const rect = document.createElementNS('http://www.w3.org/2000/svg', 'rect');
-                rect.setAttribute('x', x);
-                rect.setAttribute('y', isBullish ? openY : closeY);
-                rect.setAttribute('width', candleWidth);
-                rect.setAttribute('height', Math.max(2, Math.abs(closeY - openY)));
-                rect.setAttribute('fill', color);
-                rect.setAttribute('opacity', '0.7');
-                candleGroup.appendChild(rect);
-
-                if (c.high > Math.max(c.open, c.close)) {
-                    const line = document.createElementNS('http://www.w3.org/2000/svg', 'line');
-                    line.setAttribute('x1', x + candleWidth / 2);
-                    line.setAttribute('y1', highY);
-                    line.setAttribute('x2', x + candleWidth / 2);
-                    line.setAttribute('y2', isBullish ? openY : closeY);
-                    line.setAttribute('stroke', color);
-                    line.setAttribute('stroke-width', '0.8');
-                    candleGroup.appendChild(line);
-                }
-                if (c.low < Math.min(c.open, c.close)) {
-                    const line = document.createElementNS('http://www.w3.org/2000/svg', 'line');
-                    line.setAttribute('x1', x + candleWidth / 2);
-                    line.setAttribute('y1', isBullish ? closeY : openY);
-                    line.setAttribute('x2', x + candleWidth / 2);
-                    line.setAttribute('y2', lowY);
-                    line.setAttribute('stroke', color);
-                    line.setAttribute('stroke-width', '0.8');
-                    candleGroup.appendChild(line);
-                }
-
-                if (i % 2 === 0) {
-                    const label = document.createElementNS('http://www.w3.org/2000/svg', 'text');
-                    label.setAttribute('x', x + candleWidth / 2);
-                    label.setAttribute('y', height - 12);
-                    label.setAttribute('text-anchor', 'middle');
-                    label.setAttribute('fill', '#665F52');
-                    label.setAttribute('font-size', '9');
-                    label.textContent = c.time.slice(5);
-                    labelGroup.appendChild(label);
-                }
-            });
-
-            // markers
-            const actualTxs = transactions.filter(t => t.type === 'BUY' || t.type === 'SELL');
-            actualTxs.forEach((tx) => {
-                const price = tx.price || 50000;
-                const y = padding.top + chartHeight - (price - minPrice) * priceScale;
-
-                const idxInCandles = candles.findIndex(c => c.time === tx.date);
-                if (idxInCandles === -1) return;
-
-                const x = padding.left + idxInCandles * spacing + spacing / 2;
-                const isBuy = tx.type === 'BUY';
-                const color = isBuy ? '#AFC7A0' : '#C98F8F';
-
-                const tri = document.createElementNS('http://www.w3.org/2000/svg', 'polygon');
-                if (isBuy) {
-                    tri.setAttribute('points', `${x-8},${y+6} ${x+8},${y+6} ${x},${y-8}`);
-                } else {
-                    tri.setAttribute('points', `${x-8},${y-6} ${x+8},${y-6} ${x},${y+8}`);
-                }
-                tri.setAttribute('fill', color);
-                tri.setAttribute('opacity', '0.8');
-                markerGroup.appendChild(tri);
-
-                const circle = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
-                circle.setAttribute('cx', x);
-                circle.setAttribute('cy', y);
-                circle.setAttribute('r', '14');
-                circle.setAttribute('fill', 'none');
-                circle.setAttribute('stroke', color);
-                circle.setAttribute('stroke-width', '1');
-                circle.setAttribute('opacity', '0.2');
-                markerGroup.appendChild(circle);
-
-                const title = document.createElementNS('http://www.w3.org/2000/svg', 'title');
-                title.textContent = `${tx.type} ${tx.asset} · ${tx.quantity} @ ${tx.price} · ${formatNum(tx.total)}`;
-                markerGroup.appendChild(title);
-            });
-
-            // last price line
-            if (candles.length > 0) {
-                const last = candles[candles.length - 1];
-                const lastY = padding.top + chartHeight - (last.close - minPrice) * priceScale;
-                const line = document.createElementNS('http://www.w3.org/2000/svg', 'line');
-                line.setAttribute('x1', padding.left);
-                line.setAttribute('y1', lastY);
-                line.setAttribute('x2', width - padding.right);
-                line.setAttribute('y2', lastY);
-                line.setAttribute('stroke', '#C6A15B');
-                line.setAttribute('stroke-width', '0.8');
-                line.setAttribute('stroke-dasharray', '3,4');
-                line.setAttribute('opacity', '0.4');
-                gridGroup.appendChild(line);
-
-                const label = document.createElementNS('http://www.w3.org/2000/svg', 'text');
-                label.setAttribute('x', width - padding.right + 4);
-                label.setAttribute('y', lastY + 4);
-                label.setAttribute('fill', '#C6A15B');
-                label.setAttribute('font-size', '10');
-                label.textContent = last.close.toFixed(0);
-                labelGroup.appendChild(label);
-            }
-        }
-
-        // =============================================================
         //  INIT
         // =============================================================
         render();
-        console.log('✅ MSSM · Royal Ledger loaded');
-        console.log('📊 Spot = 39,145,922 IRT');
+        console.log('✅ MSSM · Royal Ledger (ساده و شفاف)');
+        console.log('📊 موجودی اسپات واقعی = 39,145,922 IRT');
+        console.log('📊 حساب اصلی = 100,000,000 IRT');
+        console.log('📊 مازاد = 10,010,833 IRT');
+        console.log('💰 سرمایه کل = 149,156,755 IRT');
     </script>
 </body>
 </html>
