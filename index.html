@@ -3,11 +3,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
-    <title>MSSM · Royal Ledger</title>
+    <title>MSSM · Private Wealth</title>
+    
+    <!-- ===== FAVICON ===== -->
+    <link rel="icon" type="image/png" sizes="32x32" href="https://uploadkon.ir/uploads/63d008_26MSSM.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="https://uploadkon.ir/uploads/63d008_26MSSM.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="https://uploadkon.ir/uploads/63d008_26MSSM.png">
+    <link rel="shortcut icon" href="https://uploadkon.ir/uploads/63d008_26MSSM.png">
+    
+    <!-- ===== FONTS ===== -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+    
     <style>
+        /* ===== تمام استایل‌های قبلی ===== */
         * {
             margin: 0;
             padding: 0;
@@ -17,12 +27,14 @@
 
         body {
             font-family: 'Inter', -apple-system, sans-serif;
-            background: #050403;
+            background: #050302;
             min-height: 100vh;
-            padding: 16px 12px;
+            padding: 12px 8px;
             display: flex;
             justify-content: center;
-            background-image: radial-gradient(ellipse at 50% 0%, rgba(198, 161, 91, 0.04) 0%, transparent 60%);
+            background-image:
+                radial-gradient(ellipse at 50% 0%, rgba(198, 161, 91, 0.04) 0%, transparent 50%),
+                linear-gradient(180deg, #080504 0%, #050302 100%);
             color: #F1EBDD;
             -webkit-font-smoothing: antialiased;
             -moz-osx-font-smoothing: grayscale;
@@ -32,6 +44,7 @@
             max-width: 480px;
             width: 100%;
             margin: 0 auto;
+            padding: 0 4px;
         }
 
         /* ===== HEADER ===== */
@@ -39,53 +52,68 @@
             display: flex;
             justify-content: space-between;
             align-items: center;
-            margin-bottom: 28px;
-            padding: 8px 0 14px 0;
-            border-bottom: 1px solid rgba(198, 161, 91, 0.08);
+            margin-bottom: 20px;
+            padding: 4px 0 12px 0;
+            border-bottom: 1px solid rgba(198, 161, 91, 0.06);
             flex-wrap: wrap;
-            gap: 8px;
+            gap: 4px;
         }
 
         .logo {
-            font-size: 18px;
-            font-weight: 500;
-            letter-spacing: 4px;
-            color: #C6A15B;
             display: flex;
             align-items: center;
-            gap: 10px;
+            gap: 8px;
         }
 
         .logo img {
-            height: 32px;
+            height: 28px;
             width: auto;
             border-radius: 4px;
-            filter: drop-shadow(0 0 16px rgba(198, 161, 91, 0.04));
+            filter: drop-shadow(0 0 20px rgba(198, 161, 91, 0.03));
         }
 
-        .logo span {
+        .logo-text {
+            font-size: 16px;
+            font-weight: 400;
+            letter-spacing: 4px;
+            color: #C6A15B;
+            line-height: 1;
+        }
+
+        .logo-text .sep {
             font-weight: 300;
-            opacity: 0.15;
-            margin-right: 2px;
-            font-size: 14px;
-            color: #A99F8D;
+            opacity: 0.1;
+            margin: 0 1px;
+        }
+
+        .logo-text .sub {
+            font-family: 'Playfair Display', serif;
+            font-size: 8px;
+            font-weight: 400;
+            letter-spacing: 2px;
+            color: #8D7447;
+            display: block;
+            margin-top: 1px;
+            opacity: 0.4;
         }
 
         .date-badge {
-            font-size: 11px;
+            font-family: 'Playfair Display', serif;
+            font-size: 10px;
             font-weight: 400;
             color: #A99F8D;
             letter-spacing: 0.3px;
-            padding: 4px 0;
-            border-bottom: 1px solid rgba(198, 161, 91, 0.06);
-            line-height: 1.5;
+            padding: 2px 0;
+            border-bottom: 1px solid rgba(198, 161, 91, 0.03);
+            line-height: 1.3;
+            text-align: left;
         }
 
         /* ===== TOTAL WEALTH ===== */
         .total-box {
-            padding: 18px 0 22px 0;
-            margin-bottom: 28px;
-            border-bottom: 1px solid rgba(198, 161, 91, 0.05);
+            padding: 12px 0 18px 0;
+            margin-bottom: 20px;
+            border-bottom: 1px solid rgba(198, 161, 91, 0.03);
             position: relative;
         }
 
@@ -94,102 +122,117 @@
             position: absolute;
             bottom: -1px;
             left: 0;
-            width: 80px;
+            width: 32px;
             height: 1px;
-            background: linear-gradient(90deg, rgba(198, 161, 91, 0.15), transparent);
+            background: linear-gradient(90deg, rgba(198, 161, 91, 0.2), transparent);
         }
 
         .total-box .label {
-            font-size: 10px;
+            font-family: 'Playfair Display', serif;
+            font-size: 9px;
             letter-spacing: 3px;
             text-transform: uppercase;
             color: #8D7447;
             font-weight: 400;
-            margin-bottom: 4px;
+            margin-bottom: 1px;
+            opacity: 0.6;
         }
 
         .total-box .amount {
-            font-size: 40px;
+            font-size: 36px;
             font-weight: 500;
             color: #F1EBDD;
             letter-spacing: -0.3px;
-            line-height: 1.1;
-            margin: 2px 0 12px 0;
+            line-height: 1.05;
+            margin: 1px 0 12px 0;
             word-break: break-word;
+        }
+
+        .total-box .amount .currency {
+            font-size: 14px;
+            font-weight: 300;
+            color: #8D7447;
+            letter-spacing: 1px;
+            margin-right: 2px;
+            font-family: 'Playfair Display', serif;
         }
 
         .total-box .parts {
             display: flex;
-            gap: 16px;
-            font-size: 12px;
+            gap: 6px;
+            font-size: 11px;
             color: #A99F8D;
             flex-wrap: wrap;
             padding-top: 12px;
-            border-top: 1px solid rgba(198, 161, 91, 0.03);
+            border-top: 1px solid rgba(198, 161, 91, 0.02);
         }
 
         .total-box .parts span {
             display: flex;
             align-items: center;
-            gap: 4px;
+            gap: 3px;
             flex: 1 1 auto;
-            min-width: 80px;
+            min-width: 55px;
         }
 
         .total-box .parts span+span::before {
             content: '';
             display: inline-block;
             width: 1px;
-            height: 12px;
-            background: rgba(198, 161, 91, 0.08);
-            margin-left: 10px;
+            height: 6px;
+            background: rgba(198, 161, 91, 0.03);
+            margin-left: 4px;
         }
 
         .total-box .parts strong {
             color: #C6A15B;
             font-weight: 500;
             letter-spacing: 0.2px;
-            font-size: 12px;
+            font-size: 11px;
         }
 
-        /* ===== PROFIT ROW ===== */
+        /* ===== PROFIT SECTION ===== */
         .row-2 {
             display: grid;
             grid-template-columns: 1fr 1fr;
-            gap: 16px;
-            margin-bottom: 28px;
+            gap: 12px;
+            margin-bottom: 20px;
         }
 
         .profit-box {
-            padding: 16px 0 14px 0;
-            border-bottom: 1px solid rgba(198, 161, 91, 0.04);
+            padding: 10px 0 10px 0;
+            border-bottom: 1px solid rgba(198, 161, 91, 0.02);
             position: relative;
         }
 
         .profit-box .title {
-            font-size: 9px;
+            font-family: 'Playfair Display', serif;
+            font-size: 8px;
             letter-spacing: 2px;
             color: #8D7447;
             text-transform: uppercase;
-            margin-bottom: 4px;
+            margin-bottom: 1px;
             font-weight: 400;
+            opacity: 0.5;
         }
 
         .profit-box .number {
-            font-size: 26px;
+            font-size: 22px;
             font-weight: 500;
             color: #F1EBDD;
             letter-spacing: -0.2px;
             word-break: break-word;
+            line-height: 1.1;
         }
 
         .profit-box .sub {
-            font-size: 11px;
+            font-size: 9px;
             color: #A99F8D;
-            margin-top: 6px;
+            margin-top: 4px;
             display: flex;
             flex-wrap: wrap;
-            gap: 4px 12px;
+            gap: 2px 6px;
+            line-height: 1.4;
         }
 
         .profit-box .sub strong {
@@ -199,47 +242,66 @@
 
         /* ===== TABLES ===== */
         .table-wrap {
-            padding: 18px 0 16px 0;
-            margin-bottom: 24px;
-            border-bottom: 1px solid rgba(198, 161, 91, 0.03);
+            padding: 12px 0 10px 0;
+            margin-bottom: 16px;
+            border-bottom: 1px solid rgba(198, 161, 91, 0.02);
             overflow-x: auto;
             -webkit-overflow-scrolling: touch;
+            scroll-behavior: smooth;
+            position: relative;
+        }
+
+        .table-wrap::after {
+            content: '↔';
+            position: absolute;
+            bottom: 4px;
+            right: 8px;
+            font-size: 14px;
+            color: rgba(198, 161, 91, 0.08);
+            pointer-events: none;
+            opacity: 0.6;
         }
 
         .table-wrap .title {
-            font-size: 11px;
+            font-family: 'Playfair Display', serif;
+            font-size: 10px;
             font-weight: 400;
             color: #C6A15B;
-            letter-spacing: 1.5px;
-            margin-bottom: 14px;
+            letter-spacing: 2px;
+            margin-bottom: 10px;
             text-transform: uppercase;
+            opacity: 0.6;
         }
 
         table {
             width: 100%;
             border-collapse: collapse;
-            font-size: 12px;
-            min-width: 320px;
+            font-size: 11px;
+            min-width: 420px;
         }
 
         th {
             text-align: right;
-            padding: 8px 8px 6px 8px;
+            padding: 4px 8px 4px 8px;
             color: #8D7447;
             font-weight: 400;
             letter-spacing: 0.8px;
-            border-bottom: 1px solid rgba(198, 161, 91, 0.05);
+            border-bottom: 1px solid rgba(198, 161, 91, 0.025);
             white-space: nowrap;
-            font-size: 9px;
+            font-size: 8px;
             text-transform: uppercase;
+            font-family: 'Playfair Display', serif;
+            opacity: 0.4;
         }
 
         td {
-            padding: 10px 8px;
-            border-bottom: 1px solid rgba(255, 255, 255, 0.015);
-            font-size: 12px;
+            padding: 7px 8px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.006);
+            font-size: 11px;
             color: #F1EBDD;
             word-break: break-word;
+            line-height: 1.3;
+            white-space: nowrap;
         }
 
         tr:last-child td {
@@ -247,7 +309,7 @@
         }
 
         tr:hover td {
-            background: rgba(198, 161, 91, 0.015);
+            background: rgba(198, 161, 91, 0.006);
         }
 
         .asset-name {
@@ -271,14 +333,14 @@
         .badge-buy {
             color: #AFC7A0;
             font-weight: 400;
-            font-size: 11px;
+            font-size: 9px;
             letter-spacing: 0.3px;
         }
 
         .badge-sell {
             color: #C98F8F;
             font-weight: 400;
-            font-size: 11px;
+            font-size: 9px;
             letter-spacing: 0.3px;
         }
 
@@ -288,100 +350,12 @@
         }
 
         .reconcile-box {
-            padding: 12px 0;
-            margin: 4px 0 16px 0;
-            border-top: 1px solid rgba(198, 161, 91, 0.05);
-            border-bottom: 1px solid rgba(198, 161, 91, 0.05);
-            font-size: 12px;
+            padding: 8px 0;
+            margin: 2px 0 12px 0;
+            border-top: 1px solid rgba(198, 161, 91, 0.025);
+            border-bottom: 1px solid rgba(198, 161, 91, 0.025);
+            font-size: 11px;
             color: #A99F8D;
-        }
-
-        /* ===== RESPONSIVE ===== */
-        @media (max-width: 380px) {
-            body {
-                padding: 12px 8px;
-            }
-
-            .total-box .amount {
-                font-size: 32px;
-            }
-
-            .profit-box .number {
-                font-size: 22px;
-            }
-
-            .total-box .parts {
-                gap: 10px;
-                font-size: 11px;
-            }
-
-            .total-box .parts strong {
-                font-size: 11px;
-            }
-
-            .row-2 {
-                gap: 12px;
-            }
-
-            table {
-                font-size: 11px;
-                min-width: 280px;
-            }
-
-            th {
-                font-size: 8px;
-                padding: 6px 6px 4px 6px;
-            }
-
-            td {
-                padding: 8px 6px;
-                font-size: 11px;
-            }
-        }
-
-        @media (min-width: 600px) {
-            body {
-                padding: 32px 24px;
-            }
-
-            .container {
-                max-width: 720px;
-            }
-
-            .total-box .amount {
-                font-size: 52px;
-            }
-
-            .profit-box .number {
-                font-size: 34px;
-            }
-
-            .logo {
-                font-size: 22px;
-            }
-
-            .logo img {
-                height: 40px;
-            }
-        }
-
-        @media (min-width: 1024px) {
-            .container {
-                max-width: 1000px;
-            }
-
-            .total-box .amount {
-                font-size: 62px;
-            }
-
-            .profit-box .number {
-                font-size: 38px;
-            }
-
-            table {
-                font-size: 13px;
-                min-width: 400px;
-            }
         }
 
         /* ===== SCROLLBAR ===== */
@@ -395,8 +369,175 @@
         }
 
         .table-wrap::-webkit-scrollbar-thumb {
-            background: rgba(198, 161, 91, 0.15);
+            background: rgba(198, 161, 91, 0.12);
             border-radius: 10px;
+        }
+
+        /* ===== GOLD DIVIDER ===== */
+        .gold-divider {
+            width: 20px;
+            height: 1px;
+            background: linear-gradient(90deg, rgba(198, 161, 91, 0.2), transparent);
+            margin: 0 0 6px 0;
+        }
+
+        /* ===== ANIMATIONS ===== */
+        .total-box .amount,
+        .profit-box .number {
+            transition: opacity 0.3s ease;
+        }
+
+        tr {
+            transition: background 0.15s ease;
+        }
+
+        /* ===== RESPONSIVE ===== */
+        @media (max-width: 360px) {
+            body {
+                padding: 8px 4px;
+            }
+            .container {
+                padding: 0 2px;
+            }
+            .total-box .amount {
+                font-size: 28px;
+            }
+            .profit-box .number {
+                font-size: 18px;
+            }
+            .total-box .parts {
+                font-size: 10px;
+                gap: 4px;
+            }
+            .total-box .parts strong {
+                font-size: 10px;
+            }
+            .row-2 {
+                gap: 8px;
+            }
+            table {
+                font-size: 10px;
+                min-width: 380px;
+            }
+            th {
+                font-size: 7px;
+                padding: 3px 6px 3px 6px;
+            }
+            td {
+                padding: 6px 6px;
+                font-size: 10px;
+            }
+            .logo-text {
+                font-size: 14px;
+                letter-spacing: 3px;
+            }
+            .logo img {
+                height: 22px;
+            }
+            .logo-text .sub {
+                font-size: 7px;
+            }
+            .date-badge {
+                font-size: 9px;
+            }
+            .profit-box .sub {
+                font-size: 8px;
+                gap: 1px 4px;
+            }
+            .table-wrap .title {
+                font-size: 9px;
+            }
+            .table-wrap::after {
+                font-size: 12px;
+                bottom: 2px;
+                right: 4px;
+            }
+        }
+
+        @media (min-width: 361px) and (max-width: 480px) {
+            .total-box .amount {
+                font-size: 34px;
+            }
+            .profit-box .number {
+                font-size: 22px;
+            }
+            table {
+                font-size: 11px;
+                min-width: 400px;
+            }
+            th {
+                font-size: 8px;
+                padding: 4px 8px 4px 8px;
+            }
+            td {
+                padding: 7px 8px;
+                font-size: 11px;
+            }
+            .logo-text {
+                font-size: 16px;
+            }
+            .logo img {
+                height: 28px;
+            }
+        }
+
+        @media (min-width: 600px) {
+            body {
+                padding: 32px 24px;
+            }
+            .container {
+                max-width: 720px;
+                padding: 0;
+            }
+            .total-box .amount {
+                font-size: 52px;
+            }
+            .profit-box .number {
+                font-size: 34px;
+            }
+            .logo-text {
+                font-size: 22px;
+            }
+            .logo img {
+                height: 40px;
+            }
+            table {
+                font-size: 13px;
+                min-width: 500px;
+            }
+            th {
+                font-size: 10px;
+                padding: 8px 14px 6px 14px;
+            }
+            td {
+                padding: 12px 14px;
+                font-size: 13px;
+            }
+            .total-box .parts {
+                font-size: 14px;
+                gap: 16px;
+            }
+            .total-box .parts strong {
+                font-size: 14px;
+            }
+            .profit-box .sub {
+                font-size: 12px;
+            }
+            .table-wrap::after {
+                display: none;
+            }
+        }
+
+        @media (min-width: 1024px) {
+            .container {
+                max-width: 1000px;
+            }
+            .total-box .amount {
+                font-size: 64px;
+            }
+            .profit-box .number {
+                font-size: 40px;
+            }
         }
     </style>
 </head>
@@ -406,8 +547,11 @@
         <!-- ===== HEADER ===== -->
         <div class="header">
             <div class="logo">
-                <img src="https://uploadkon.ir/uploads/63d008_26MSSM.png" alt="MSSM" onerror="this.style.display='none'">
-              
+                <img src="https://uploadkon.ir/uploads/63d008_26MSSM.png" alt="MSSM">
+                <div class="logo-text">
+                    MSSM<span class="sep">·</span>
+                    <span class="sub">PRIVATE LEDGER</span>
+                </div>
             </div>
             <div class="date-badge" id="dateDisplay"></div>
         </div>
@@ -415,7 +559,8 @@
         <!-- ===== TOTAL WEALTH ===== -->
         <div class="total-box">
             <div class="label">سرمایه کل · TOTAL WEALTH</div>
-            <div class="amount" id="totalCapital">۰ IRT</div>
+            <div class="amount" id="totalCapital">۰ <span class="currency">IRT</span></div>
+            <div class="gold-divider"></div>
             <div class="parts">
                 <span>حساب اصلی <strong id="mainCashDisplay">۰</strong></span>
                 <span>موجودی اسپات <strong id="spotDisplay">۰</strong></span>
@@ -436,7 +581,7 @@
             </div>
             <div class="profit-box">
                 <div class="title">مازاد · SURPLUS</div>
-                <div class="number" id="surplusProfitDisplay">۱۰٬۰۱۰٬۸۳۳ IRT</div>
+                <div class="number" id="surplusProfitDisplay">۱۰٬۰۱۰٬۸۳۳</div>
                 <div class="sub">سرمایه جداگانه</div>
             </div>
         </div>
@@ -446,7 +591,7 @@
 
         <!-- ===== ASSET TABLE ===== -->
         <div class="table-wrap">
-            <div class="title"> دارایی‌های جاری · CURRENT HOLDINGS</div>
+            <div class="title">📊 دارایی‌های جاری · CURRENT HOLDINGS</div>
             <table>
                 <thead>
                     <tr>
@@ -464,7 +609,7 @@
 
         <!-- ===== TRANSACTION TABLE ===== -->
         <div class="table-wrap">
-            <div class="title"> تاریخچه معاملات · TRADE LOG</div>
+            <div class="title">📜 تاریخچه معاملات · TRADE LOG</div>
             <table>
                 <thead>
                     <tr>
@@ -545,6 +690,10 @@
         // =============================================================
         function formatNum(n) {
             return Number(n).toLocaleString('fa-IR') + ' IRT';
+        }
+
+        function formatNumShort(n) {
+            return Number(n).toLocaleString('fa-IR');
         }
 
         function formatPercent(n) {
@@ -723,20 +872,22 @@
             } = state;
 
             // TOTAL WEALTH
-            document.getElementById('totalCapital').textContent = formatNum(totalCapital);
-            document.getElementById('mainCashDisplay').textContent = formatNum(mainCash);
-            document.getElementById('spotDisplay').textContent = formatNum(spotCash);
-            document.getElementById('surplusDisplay').textContent = formatNum(surplus);
+            document.getElementById('totalCapital').innerHTML = formatNumShort(totalCapital) +
+                ' <span class="currency">IRT</span>';
+            document.getElementById('mainCashDisplay').textContent = formatNumShort(mainCash) + ' IRT';
+            document.getElementById('spotDisplay').textContent = formatNumShort(spotCash) + ' IRT';
+            document.getElementById('surplusDisplay').textContent = formatNumShort(surplus) + ' IRT';
 
             // PROFIT
             const sign = totalProfit >= 0 ? '+' : '';
-            document.getElementById('profitDisplay').textContent = sign + formatNum(totalProfit);
-            document.getElementById('realizedProfitDisplay').textContent = (totalRealizedProfit >= 0 ? '+' : '') + formatNum(
-                totalRealizedProfit);
-            document.getElementById('unrealizedProfitDisplay').textContent = (totalUnrealizedProfit >= 0 ? '+' : '') + formatNum(
-                totalUnrealizedProfit);
+            document.getElementById('profitDisplay').textContent = sign + formatNumShort(totalProfit) + ' IRT';
+            document.getElementById('realizedProfitDisplay').textContent = (totalRealizedProfit >= 0 ? '+' : '') + formatNumShort(
+                totalRealizedProfit) + ' IRT';
+            document.getElementById('unrealizedProfitDisplay').textContent = (totalUnrealizedProfit >= 0 ? '+' : '') +
+                formatNumShort(
+                    totalUnrealizedProfit) + ' IRT';
             document.getElementById('roiDisplay').textContent = (roi >= 0 ? '+' : '') + roi.toFixed(2) + '%';
-            document.getElementById('surplusProfitDisplay').textContent = formatNum(surplus);
+            document.getElementById('surplusProfitDisplay').textContent = formatNumShort(surplus);
 
             // WARNINGS
             const warningDiv = document.getElementById('reconcileWarning');
@@ -752,30 +903,30 @@
             tbody.innerHTML = '';
             if (assetRows.length === 0) {
                 tbody.innerHTML =
-                    `<tr><td colspan="6" style="text-align:center;color:#665F52;padding:14px;">هیچ دارایی در اختیار نیست</td></tr>`;
+                    `<tr><td colspan="6" style="text-align:center;color:#665F52;padding:10px;font-size:11px;">هیچ دارایی در اختیار نیست</td></tr>`;
             } else {
                 assetRows.forEach(row => {
                     const plClass = row.pl >= 0 ? 'positive' : 'negative';
                     const roiClass = row.roi >= 0 ? 'positive' : 'negative';
                     const tr = document.createElement('tr');
                     tr.innerHTML = `
-                        <td class="asset-name">${row.asset}</td>
-                        <td>${row.quantity.toFixed(2)}</td>
-                        <td>${formatNum(row.avgCost)}</td>
-                        <td>${formatNum(row.currentValue)}</td>
-                        <td class="${plClass}">${row.pl >= 0 ? '+' : ''}${formatNum(row.pl)}</td>
-                        <td class="${roiClass}">${row.roi >= 0 ? '+' : ''}${row.roi.toFixed(2)}%</td>
-                    `;
+                                <td class="asset-name">${row.asset}</td>
+                                <td>${row.quantity.toFixed(2)}</td>
+                                <td>${formatNumShort(row.avgCost)}</td>
+                                <td>${formatNumShort(row.currentValue)}</td>
+                                <td class="${plClass}">${row.pl >= 0 ? '+' : ''}${formatNumShort(row.pl)}</td>
+                                <td class="${roiClass}">${row.roi >= 0 ? '+' : ''}${row.roi.toFixed(2)}%</td>
+                            `;
                     tbody.appendChild(tr);
                 });
             }
 
-            // TRANSACTION TABLE (ساده شده)
+            // TRANSACTION TABLE
             const txBody = document.getElementById('transactionBody');
             txBody.innerHTML = '';
             if (transactions.length === 0) {
                 txBody.innerHTML =
-                    `<tr><td colspan="7" style="text-align:center;color:#665F52;padding:14px;">هیچ معامله‌ای ثبت نشده</td></tr>`;
+                    `<tr><td colspan="7" style="text-align:center;color:#665F52;padding:10px;font-size:11px;">هیچ معامله‌ای ثبت نشده</td></tr>`;
             } else {
                 transactions.forEach(tx => {
                     const tr = document.createElement('tr');
@@ -783,17 +934,18 @@
                     const typeClass = isBuy ? 'badge-buy' : 'badge-sell';
                     const typeText = isBuy ? 'BUY' : 'SELL';
                     const profitClass = tx.profit >= 0 ? 'positive' : 'negative';
-                    const profitText = tx.profit !== 0 ? (tx.profit >= 0 ? '+' : '') + formatNum(tx.profit) : '—';
+                    const profitText = tx.profit !== 0 ? (tx.profit >= 0 ? '+' : '') + formatNumShort(tx.profit) +
+                        ' IRT' : '—';
 
                     tr.innerHTML = `
-                        <td class="text-muted">${tx.date || '—'}</td>
-                        <td class="asset-name">${tx.asset}</td>
-                        <td><span class="${typeClass}">${typeText}</span></td>
-                        <td>${tx.quantity.toFixed(2)}</td>
-                        <td>${tx.price ? tx.price.toLocaleString() : '—'}</td>
-                        <td>${tx.total ? formatNum(tx.total) : '—'}</td>
-                        <td class="${profitClass}">${profitText}</td>
-                    `;
+                                <td class="text-muted">${tx.date || '—'}</td>
+                                <td class="asset-name">${tx.asset}</td>
+                                <td><span class="${typeClass}">${typeText}</span></td>
+                                <td>${tx.quantity.toFixed(2)}</td>
+                                <td>${tx.price ? tx.price.toLocaleString() : '—'}</td>
+                                <td>${tx.total ? formatNumShort(tx.total) + ' IRT' : '—'}</td>
+                                <td class="${profitClass}">${profitText}</td>
+                            `;
                     txBody.appendChild(tr);
                 });
             }
@@ -812,7 +964,7 @@
         //  INIT
         // =============================================================
         render();
-        console.log('✅ MSSM · Royal Ledger (ساده و شفاف)');
+        console.log('✅ MSSM · Royal Ledger (با Favicon)');
         console.log('📊 موجودی اسپات واقعی = 39,145,922 IRT');
         console.log('📊 حساب اصلی = 100,000,000 IRT');
         console.log('📊 مازاد = 10,010,833 IRT');
